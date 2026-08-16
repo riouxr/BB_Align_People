@@ -1,0 +1,21 @@
+schema_version = "1.0.0"
+
+id = "bb_align_people"
+version = "1.0.0"
+name = "BB Align People"
+tagline = "Orient selected objects toward the active object"
+maintainer = "Blender Bob"
+type = "add-on"
+
+website = "https://github.com/blenderbob"
+
+tags = ["Animation", "Object"]
+
+blender_version_min = "4.5.0"
+
+license = [
+    "SPDX:GPL-3.0-or-later",
+]
+
+[permissions]
+files = "None"
