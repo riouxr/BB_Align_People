@@ -1,13 +1,13 @@
 schema_version = "1.0.0"
 
 id = "bb_align_people"
-version = "1.0.0"
+version = "1.0.1"
 name = "BB Align People"
 tagline = "Orient selected objects toward the active object"
 maintainer = "Blender Bob"
 type = "add-on"
 
-website = "https://github.com/blenderbob"
+website = "https://github.com/riouxr/BB_Align_People"
 
 tags = ["Animation", "Object"]
 
