@@ -28,3 +28,7 @@ Blender 4.5 or newer.
 The rotation mode of each oriented object is switched to quaternion. Objects
 sitting exactly on top of the target are skipped, since there is no direction
 to face.
+
+## License
+
+GPL-3.0-or-later. See [LICENSE](LICENSE).
